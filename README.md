@@ -10,7 +10,7 @@
     - <https://github.com/pqrs-org/KE-complex_modifications>
     - [![Build Status](https://github.com/pqrs-org/KE-complex_modifications/workflows/KE-complex_modifications%20CI/badge.svg)](https://github.com/pqrs-org/KE-complex_modifications/actions)
       [![License](https://img.shields.io/badge/license-Public%20Domain-blue.svg)](https://github.com/pqrs-org/KE-complex_modifications/blob/main/LICENSE.md)
-- `Karabiner-Elements-user-command-receiver`
+- Karabiner-Elements-user-command-receiver
     - <https://github.com/pqrs-org/Karabiner-Elements-user-command-receiver>
     - [![License](https://img.shields.io/badge/license-Public%20Domain-blue.svg)](https://github.com/pqrs-org/Karabiner-Elements-user-command-receiver/blob/main/LICENSE)
 - Scripts for generating Karabiner-Elements complex_modifications rules
