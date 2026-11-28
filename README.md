@@ -17,6 +17,10 @@
     - <https://github.com/pqrs-org/KE-complex_modifications-core>
     - [![Build Status](https://github.com/pqrs-org/KE-complex_modifications-core/workflows/KE-complex_modifications-core%20CI/badge.svg)](https://github.com/pqrs-org/KE-complex_modifications-core/actions)
       [![License](https://img.shields.io/badge/license-Public%20Domain-blue.svg)](https://github.com/pqrs-org/KE-complex_modifications-core/blob/main/LICENSE.md)
+- Karabiner-CoreHID-VirtualHIDDevice
+    - <https://github.com/pqrs-org/Karabiner-CoreHID-VirtualHIDDevice>
+    - [![Build Status](https://github.com/pqrs-org/Karabiner-CoreHID-VirtualHIDDevice/workflows/CI/badge.svg)](https://github.com/pqrs-org/Karabiner-CoreHID-VirtualHIDDevice/actions)
+      [![License](https://img.shields.io/badge/license-Public%20Domain-blue.svg)](https://github.com/pqrs-org/Karabiner-CoreHID-VirtualHIDDevice/blob/main/LICENSE.md)
 - Karabiner-DriverKit-VirtualHIDDevice
     - <https://github.com/pqrs-org/Karabiner-DriverKit-VirtualHIDDevice>
     - [![Build Status](https://github.com/pqrs-org/Karabiner-DriverKit-VirtualHIDDevice/workflows/CI/badge.svg)](https://github.com/pqrs-org/Karabiner-DriverKit-VirtualHIDDevice/actions)
