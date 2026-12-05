@@ -375,8 +375,10 @@
 
 ## Tools
 
-- cpm-cmake-package-lock
+- vendor-package-manager
     - <https://github.com/pqrs-org/vendor-package-manager>
+    - [![Build Status](https://github.com/pqrs-org/vendor-package-manager/workflows/CI/badge.svg)](https://github.com/pqrs-org/vendor-package-manager/actions)
+      [![License](https://img.shields.io/badge/license-Boost%20Software%20License-blue.svg)](https://github.com/pqrs-org/vendor-package-manager/blob/main/LICENSE.md)
 
 ## Sites
 
