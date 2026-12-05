@@ -373,17 +373,10 @@
     - [![Build Status](https://github.com/pqrs-org/cpp-osx-xpc/workflows/CI/badge.svg)](https://github.com/pqrs-org/cpp-osx-xpc/actions)
       [![License](https://img.shields.io/badge/license-Boost%20Software%20License-blue.svg)](https://github.com/pqrs-org/cpp-osx-xpc/blob/main/LICENSE.md)
 
-## Objective-C library
-
-- objc-weakify
-    - <https://github.com/pqrs-org/objc-weakify>
-    - [![Build Status](https://github.com/pqrs-org/objc-weakify/workflows/CI/badge.svg)](https://github.com/pqrs-org/objc-weakify/actions)
-      [![License](https://img.shields.io/badge/license-MIT%20License-blue.svg)](https://github.com/pqrs-org/objc-weakify/blob/main/LICENSE.md)
-
-## Recipes for CPM.cmake
+## Tools
 
 - cpm-cmake-package-lock
-    - <https://github.com/pqrs-org/cpm-cmake-package-lock>
+    - <https://github.com/pqrs-org/vendor-package-manager>
 
 ## Sites
 
