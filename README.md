@@ -340,10 +340,6 @@
     - <https://github.com/pqrs-org/cpp-osx-os_kext_return>
     - [![Build Status](https://github.com/pqrs-org/cpp-osx-os_kext_return/workflows/CI/badge.svg)](https://github.com/pqrs-org/cpp-osx-os_kext_return/actions)
       [![License](https://img.shields.io/badge/license-Boost%20Software%20License-blue.svg)](https://github.com/pqrs-org/cpp-osx-os_kext_return/blob/main/LICENSE.md)
-- cpp-osx-process_codesign_monitor
-    - <https://github.com/pqrs-org/cpp-osx-process_codesign_monitor>
-    - [![Build Status](https://github.com/pqrs-org/cpp-osx-process_codesign_monitor/workflows/CI/badge.svg)](https://github.com/pqrs-org/cpp-osx-process_codesign_monitor/actions)
-      [![License](https://img.shields.io/badge/license-Boost%20Software%20License-blue.svg)](https://github.com/pqrs-org/cpp-osx-process_codesign_monitor/blob/main/LICENSE.md)
 - cpp-osx-process_info
     - <https://github.com/pqrs-org/cpp-osx-process_info>
     - [![Build Status](https://github.com/pqrs-org/cpp-osx-process_info/workflows/CI/badge.svg)](https://github.com/pqrs-org/cpp-osx-process_info/actions)
