@@ -240,10 +240,6 @@
     - <https://github.com/pqrs-org/cpp-osx-file_monitor>
     - [![Build Status](https://github.com/pqrs-org/cpp-osx-file_monitor/workflows/CI/badge.svg)](https://github.com/pqrs-org/cpp-osx-file_monitor/actions)
       [![License](https://img.shields.io/badge/license-Boost%20Software%20License-blue.svg)](https://github.com/pqrs-org/cpp-osx-file_monitor/blob/main/LICENSE.md)
-- cpp-osx-frontmost_application_monitor
-    - <https://github.com/pqrs-org/cpp-osx-frontmost_application_monitor>
-    - [![Build Status](https://github.com/pqrs-org/cpp-osx-frontmost_application_monitor/workflows/CI/badge.svg)](https://github.com/pqrs-org/cpp-osx-frontmost_application_monitor/actions)
-      [![License](https://img.shields.io/badge/license-Boost%20Software%20License-blue.svg)](https://github.com/pqrs-org/cpp-osx-frontmost_application_monitor/blob/main/LICENSE.md)
 - cpp-osx-hitoolbox
     - <https://github.com/pqrs-org/cpp-osx-hitoolbox>
     - [![Build Status](https://github.com/pqrs-org/cpp-osx-hitoolbox/workflows/CI/badge.svg)](https://github.com/pqrs-org/cpp-osx-hitoolbox/actions)
