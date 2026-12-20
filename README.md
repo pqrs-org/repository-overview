@@ -90,6 +90,10 @@
     - <https://github.com/pqrs-org/cpp-dispatcher>
     - [![Build Status](https://github.com/pqrs-org/cpp-dispatcher/workflows/CI/badge.svg)](https://github.com/pqrs-org/cpp-dispatcher/actions)
       [![License](https://img.shields.io/badge/license-Boost%20Software%20License-blue.svg)](https://github.com/pqrs-org/cpp-dispatcher/blob/main/LICENSE.md)
+- cpp-duktape
+    - <https://github.com/pqrs-org/cpp-duktape>
+    - [![Build Status](https://github.com/pqrs-org/cpp-duktape/workflows/CI/badge.svg)](https://github.com/pqrs-org/cpp-duktape/actions)
+      [![License](https://img.shields.io/badge/license-Boost%20Software%20License-blue.svg)](https://github.com/pqrs-org/cpp-duktape/blob/main/LICENSE.md)
 - cpp-environment_variable
     - <https://github.com/pqrs-org/cpp-environment_variable>
     - [![Build Status](https://github.com/pqrs-org/cpp-environment_variable/workflows/CI/badge.svg)](https://github.com/pqrs-org/cpp-environment_variable/actions)
